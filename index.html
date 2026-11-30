@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crafto Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body>
+  <div class="page">
+    <div class="topbar">
+      <div class="container">
+        <div class="topbar__left">
+          <span class="dot"></span>
+          Open daily 11:00 - 23:30
+        </div>
+        <div class="topbar__right">
+          <a href="tel:+390234567890">+39 02 3456 7890</a>
+          <span class="divider">/</span>
+          <a href="reservation.html" class="link-underline">Book a table</a>
+        </div>
+      </div>
+    </div>
+
+    <header class="navbar" id="navbar">
+      <div class="container nav__inner">
+        <a class="logo" href="index.html">Crafto<span>Restaurant</span></a>
+        <nav class="nav__links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="menu.html">Menu</a>
+          <a href="chef.html">Chef</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="reservation.html">Reservation</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="nav__cta" onclick="window.location.href='reservation.html'">Reserve</button>
+        <button class="nav__toggle" id="navToggle" aria-label="Open navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero__background"></div>
+        <div class="hero__overlay"></div>
+        <div class="container hero__content">
+          <div class="hero__label">Crafted Taste Since 1998</div>
+          <h1>Experience immersive fine dining in the heart of the city.</h1>
+          <p>Seasonal menus curated by award-winning chefs, paired with rare wines and intimate ambience.</p>
+          <div class="hero__actions">
+            <a class="btn btn-primary" href="reservation.html">Book your table</a>
+            <a class="btn btn-outline" href="menu.html">View menu</a>
+          </div>
+          <div class="hero__badges">
+            <div class="badge">
+              <span class="badge__title">Michelin</span>
+              <span class="badge__text">Recognized experience</span>
+            </div>
+            <div class="badge">
+              <span class="badge__title">4.9/5</span>
+              <span class="badge__text">Guest satisfaction</span>
+            </div>
+            <div class="badge">
+              <span class="badge__title">24</span>
+              <span class="badge__text">Signature dishes</span>
+            </div>
+          </div>
+        </div>
+        <div class="floating-card">
+          <p class="floating-card__label">Tonight's featured pairing</p>
+          <p class="floating-card__title">Porcini risotto &amp; Barolo</p>
+          <p class="floating-card__meta">Table-side finishing · Limited plates</p>
+        </div>
+      </section>
+
+      <section class="about section has-ornament" id="about">
+        <div class="model-ornament" aria-hidden="true">
+          <model-viewer
+            id="aboutBottle"
+            src="wine_bottle.glb"
+            alt=""
+            disable-zoom
+            interaction-prompt="none"
+            camera-orbit="0deg 75deg 1.8m"
+            exposure="1.1"
+            shadow-intensity="0.8"
+            auto-rotate="false"
+          ></model-viewer>
+        </div>
+        <div class="container grid grid-2">
+          <div class="media-frame">
+            <img src="assets/img/about.avif" alt="Restaurant interior">
+            <div class="media-tag">Private dining room</div>
+          </div>
+          <div class="section__content">
+            <p class="eyebrow">About us</p>
+            <h2>Where modern gastronomy meets timeless hospitality.</h2>
+            <p>Our team carefully crafts each course to showcase the finest regional ingredients, layered textures, and elegant plating. The dining room blends warm wood, soft lighting, and curated playlists to create a relaxed yet elevated atmosphere.</p>
+            <div class="stats">
+              <div class="stat">
+                <div class="stat__number" data-count="25">0</div>
+                <div class="stat__label">Years of excellence</div>
+              </div>
+              <div class="stat">
+                <div class="stat__number" data-count="120">0</div>
+                <div class="stat__label">Wine labels</div>
+              </div>
+              <div class="stat">
+                <div class="stat__number" data-count="18">0</div>
+                <div class="stat__label">Chef accolades</div>
+              </div>
+            </div>
+            <div class="signature">
+              <img src="assets/img/etena_riva.avif" alt="Head chef portrait">
+              <div>
+                <p class="signature__name">Elena Riva</p>
+                <p class="signature__role">Executive Chef</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="highlights section" id="highlights">
+        <div class="container">
+          <p class="eyebrow">Signature dishes</p>
+          <div class="section__header">
+            <h2>Culinary highlights crafted nightly.</h2>
+            <a class="link-underline" href="menu.html">View full menu</a>
+          </div>
+          <div class="highlight__grid">
+            <article class="highlight">
+              <div class="highlight__img">
+                <img src="assets/img/roasted_langoustine.jpg" alt="Langoustine dish">
+              </div>
+              <div class="highlight__body">
+                <p class="highlight__label">Sea</p>
+                <h3>Roasted langoustine</h3>
+                <p class="highlight__text">Saffron butter, smoked leek ash, caviar pearls.</p>
+              </div>
+            </article>
+            <article class="highlight">
+              <div class="highlight__img">
+                <img src="assets/img/truffle_tagliolini.jpg" alt="Truffle pasta">
+              </div>
+              <div class="highlight__body">
+                <p class="highlight__label">Pasta</p>
+                <h3>Black truffle tagliolini</h3>
+                <p class="highlight__text">Handmade daily, aged pecorino, brown butter glaze.</p>
+              </div>
+            </article>
+            <article class="highlight">
+              <div class="highlight__img">
+                <img src="assets/img/ribs.jpg" alt="Short rib">
+              </div>
+              <div class="highlight__body">
+                <p class="highlight__label">Land</p>
+                <h3>Cocoa-braised short rib</h3>
+                <p class="highlight__text">Smoked mash, glazed baby carrots, Barolo reduction.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="menu section" id="menu">
+        <div class="container">
+          <p class="eyebrow">Signature menu</p>
+          <div class="section__header">
+            <h2>Curated plates designed for memorable evenings.</h2>
+            <a class="link-underline" href="#">Download full menu</a>
+          </div>
+          <div class="menu__grid">
+            <div class="menu__group">
+              <h3>Starters</h3>
+              <div class="menu__item">
+                <div>
+                  <p class="menu__title">Amberjack Crudo</p>
+                  <p class="menu__desc">Yuzu kosho, pickled shallots, smoked olive oil</p>
+                </div>
+                <span class="menu__price">€18</span>
+              </div>
+              <div class="menu__item">
+                <div>
+                  <p class="menu__title">Charred Octopus</p>
+                  <p class="menu__desc">Chorizo emulsion, confit potatoes, fennel pollen</p>
+                </div>
+                <span class="menu__price">€21</span>
+              </div>
+              <div class="menu__item">
+                <div>
+                  <p class="menu__title">Porcini Arancini</p>
+                  <p class="menu__desc">Aged parmesan, truffle aioli, lemon zest</p>
+                </div>
+                <span class="menu__price">€16</span>
+              </div>
+            </div>
+            <div class="menu__group">
+              <h3>Mains</h3>
+              <div class="menu__item">
+                <div>
+                  <p class="menu__title">Seared Sea Bass</p>
+                  <p class="menu__desc">Artichoke barigoule, saffron broth, basil oil</p>
+                </div>
+                <span class="menu__price">€32</span>
+              </div>
+              <div class="menu__item">
+                <div>
+                  <p class="menu__title">Braised Short Rib</p>
+                  <p class="menu__desc">Smoked mash, glazed baby carrots, cacao jus</p>
+                </div>
+                <span class="menu__price">€36</span>
+              </div>
+              <div class="menu__item">
+                <div>
+                  <p class="menu__title">Wild Mushroom Risotto</p>
+                  <p class="menu__desc">Porcini broth, pecorino, roasted hazelnuts</p>
+                </div>
+                <span class="menu__price">€28</span>
+              </div>
+            </div>
+            <div class="menu__group">
+              <h3>Experience</h3>
+              <div class="menu__item">
+                <div>
+                  <p class="menu__title">Tasting Journey</p>
+                  <p class="menu__desc">Seven courses inspired by the season with wine pairing</p>
+                </div>
+                <span class="menu__price">€120</span>
+              </div>
+              <div class="menu__item">
+                <div>
+                  <p class="menu__title">Chef's Counter</p>
+                  <p class="menu__desc">Interactive degustation at the kitchen counter (8 seats)</p>
+                </div>
+                <span class="menu__price">€145</span>
+              </div>
+              <div class="menu__item">
+                <div>
+                  <p class="menu__title">Sommelier Flight</p>
+                  <p class="menu__desc">Curated cellar highlights, five pours</p>
+                </div>
+                <span class="menu__price">€58</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="story section">
+        <div class="container grid grid-2">
+          <div class="section__content">
+            <p class="eyebrow">Our story</p>
+            <h2>A theatre of flavors inspired by northern Italy.</h2>
+            <p>From wood-fired techniques to tableside finishing, our kitchen celebrates craft with every detail. Seasonal tasting menus are composed weekly, harmonizing fresh market produce with the richness of handmade pastas, aged meats, and rare wines.</p>
+            <div class="ticks">
+              <div class="tick">Locally sourced, organic farms</div>
+              <div class="tick">Handmade pasta prepared daily</div>
+              <div class="tick">Curated cellar with vintage selections</div>
+            </div>
+          </div>
+          <div class="story__card">
+            <p class="story__label">Tonight's reservation</p>
+            <h3>Reserve your private corner overlooking the open kitchen.</h3>
+            <p class="story__meta">Ideal for anniversaries, business dinners, and intimate celebrations.</p>
+            <button class="btn btn-primary" onclick="document.getElementById('reservation').scrollIntoView({behavior:'smooth'})">Book now</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="specials section" id="chef">
+        <div class="container grid grid-2">
+          <div class="media-frame vertical">
+            <img src="assets/img/chefs.avif" alt="Chef preparing dish">
+            <div class="media-tag">Chef's counter</div>
+          </div>
+          <div class="section__content">
+            <p class="eyebrow">Chef's table</p>
+            <h2>Intimate experiences by Chef Elena.</h2>
+            <p>Each evening the chef crafts a limited sequence of dishes inspired by the market and guests at the counter. Expect unexpected pairings, smoke-infused sauces, and playful desserts.</p>
+            <div class="paired">
+              <div>
+                <p class="paired__title">Seasonal highlights</p>
+                <p class="paired__desc">Roasted langoustine with saffron butter · Black truffle tagliolini · Burnt vanilla semifreddo</p>
+              </div>
+              <div>
+                <p class="paired__title">Wine stories</p>
+                <p class="paired__desc">Sommelier-led journey across Piedmont, Burgundy, and boutique biodynamic vineyards.</p>
+              </div>
+            </div>
+            <div class="cta-inline">
+            <a class="btn btn-outline" href="gallery.html">View gallery</a>
+            <a class="btn btn-primary" href="reservation.html">Reserve seat</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery section" id="gallery">
+        <div class="container">
+          <p class="eyebrow">Gallery</p>
+          <h2>Moments from our kitchen and dining room.</h2>
+          <div class="gallery__grid">
+            <div class="gallery__item large">
+              <img src="assets/img/dinning_room.avif" alt="Dining room">
+            </div>
+            <div class="gallery__item">
+              <img src="assets/img/table_set.jpg" alt="Table set">
+            </div>
+            <div class="gallery__item tall">
+              <img src="assets/img/chef_plating.avif" alt="Chef plating">
+            </div>
+            <div class="gallery__item">
+              <img src="assets/img/fine_dinning.avif" alt="Fine dining">
+            </div>
+            <div class="gallery__item wide">
+              <img src="assets/img/wine.jpg" alt="Wine cellar">
+            </div>
+            <div class="gallery__item">
+              <img src="assets/img/dessert.jpg" alt="Dessert">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials section">
+        <div class="container">
+          <p class="eyebrow">Reviews</p>
+          <div class="section__header">
+            <h2>Guests remember the details.</h2>
+            <div class="rating">
+              <span class="rating__score">4.9</span>
+              <span class="rating__text">on 1,200+ reviews</span>
+            </div>
+          </div>
+          <div class="testimonial__track" id="testimonialTrack">
+            <article class="testimonial active">
+              <p class="testimonial__quote">“A masterclass in hospitality. Every course felt like a story, beautifully paced and plated.”</p>
+              <div class="testimonial__meta">
+                <span class="name">Giulia R.</span>
+                <span class="role">Food journalist</span>
+              </div>
+            </article>
+            <article class="testimonial">
+              <p class="testimonial__quote">“The chef's counter is theatre—smoke, fire, and flawless flavor. Wine pairing was spot on.”</p>
+              <div class="testimonial__meta">
+                <span class="name">Lorenzo M.</span>
+                <span class="role">Sommelier</span>
+              </div>
+            </article>
+            <article class="testimonial">
+              <p class="testimonial__quote">“Attentive without being intrusive. The team remembers preferences and makes every celebration special.”</p>
+              <div class="testimonial__meta">
+                <span class="name">Sofia P.</span>
+                <span class="role">Event planner</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="reservation section" id="reservation">
+        <div class="container grid grid-2">
+          <div class="section__content">
+            <p class="eyebrow">Reservation</p>
+            <h2>Book an evening with us.</h2>
+            <p>For private events or parties larger than eight, please contact our concierge for bespoke arrangements.</p>
+            <div class="contact-info">
+              <div>
+                <p class="contact__label">Call us</p>
+                <p class="contact__value">+39 02 3456 7890</p>
+              </div>
+              <div>
+                <p class="contact__label">Email</p>
+                <p class="contact__value">reservations@crafto.it</p>
+              </div>
+            </div>
+          </div>
+          <form class="form">
+            <div class="form__row">
+              <label for="name">Full name</label>
+              <input id="name" name="name" placeholder="Alexandra Rossi" required>
+            </div>
+            <div class="form__row">
+              <label for="email">Email</label>
+              <input id="email" type="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form__row two">
+              <div>
+                <label for="date">Date</label>
+                <input id="date" type="date" name="date" required>
+              </div>
+              <div>
+                <label for="time">Time</label>
+                <input id="time" type="time" name="time" required>
+              </div>
+            </div>
+            <div class="form__row">
+              <label for="guests">Guests</label>
+              <input id="guests" type="number" min="1" max="12" value="2" required>
+            </div>
+            <div class="form__row">
+              <label for="notes">Notes</label>
+              <textarea id="notes" rows="3" placeholder="Allergies, preferences, celebrations..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit reservation</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="news section">
+        <div class="container">
+          <p class="eyebrow">Journal</p>
+          <div class="section__header">
+            <h2>Stories from the kitchen.</h2>
+            <a class="link-underline" href="#">View all</a>
+          </div>
+          <div class="cards">
+            <article class="card">
+              <img src="assets/img/seasonal_produce.avif" alt="Seasonal produce">
+              <div class="card__body">
+                <p class="card__meta">Seasonal menu</p>
+                <h3>Autumn harvest arrives to the tasting menu</h3>
+                <p class="card__text">Chef Elena introduces woodland flavors, roasted chestnuts, and saffron reductions.</p>
+              </div>
+            </article>
+            <article class="card">
+              <img src="assets/img/wine_cellar.avif" alt="Wine cellar">
+              <div class="card__body">
+                <p class="card__meta">Cellar</p>
+                <h3>New Burgundy vintages added to the cellar</h3>
+                <p class="card__text">Our sommelier curates limited allocations from small family domaines.</p>
+              </div>
+            </article>
+            <article class="card">
+              <img src="assets/img/dinning_expirience.avif" alt="Dining experience">
+              <div class="card__body">
+                <p class="card__meta">Experiences</p>
+                <h3>Chef's counter evenings now available weekly</h3>
+                <p class="card__text">Eight seats, multi-sensory pairings, and direct interaction with the kitchen.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer section" id="contact">
+      <div class="container grid grid-3">
+        <div>
+          <a class="logo" href="#home">Crafto<span>Restaurant</span></a>
+          <p class="footer__text">Fine dining destination blending seasonal Italian cuisine with contemporary flair.</p>
+        </div>
+        <div>
+          <p class="footer__label">Visit us</p>
+          <p class="footer__text">Via Brera 14, Milano<br>Open daily 11:00 - 23:30</p>
+          <p class="footer__text">Tel: +39 02 3456 7890</p>
+        </div>
+        <div>
+          <p class="footer__label">Stay updated</p>
+          <form class="footer__form">
+            <input type="email" placeholder="Your email">
+            <button type="submit">Subscribe</button>
+          </form>
+          <div class="social">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Tripadvisor</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__base">
+        <div class="container footer__base-inner">
+          <span>© 2025 Crafto Restaurant. All rights reserved.</span>
+          <span>Designed for your bespoke dining experience.</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

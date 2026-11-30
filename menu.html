@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - Crafto Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <div class="topbar">
+      <div class="container">
+        <div class="topbar__left">
+          <span class="dot"></span>
+          Open daily 11:00 - 23:30
+        </div>
+        <div class="topbar__right">
+          <a href="tel:+390234567890">+39 02 3456 7890</a>
+          <span class="divider">/</span>
+          <a href="reservation.html" class="link-underline">Book a table</a>
+        </div>
+      </div>
+    </div>
+
+    <header class="navbar" id="navbar">
+      <div class="container nav__inner">
+        <a class="logo" href="index.html">Crafto<span>Restaurant</span></a>
+        <nav class="nav__links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="menu.html">Menu</a>
+          <a href="chef.html">Chef</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="reservation.html">Reservation</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="nav__cta" onclick="window.location.href='reservation.html'">Reserve</button>
+        <button class="nav__toggle" id="navToggle" aria-label="Open navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero__background" style="background-image:url('assets/img/menu_background.avif'); filter: brightness(0.45);"></div>
+        <div class="hero__overlay"></div>
+        <div class="container hero__content">
+          <div class="hero__label">Signature menu</div>
+          <h1>Seasonal dishes crafted for immersive evenings.</h1>
+          <p>Tasting journeys, à la carte favorites, and curated pairings inspired by the markets of northern Italy.</p>
+          <div class="hero__actions">
+            <a class="btn btn-primary" href="reservation.html">Reserve now</a>
+            <a class="btn btn-outline" href="#a-la-carte">View à la carte</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="menu section" id="a-la-carte">
+        <div class="container">
+          <p class="eyebrow">À la carte</p>
+          <div class="section__header">
+            <h2>Curated plates designed for memorable evenings.</h2>
+            <a class="link-underline" href="#">Download full menu</a>
+          </div>
+          <div class="menu__grid">
+            <div class="menu__group">
+              <h3>Starters</h3>
+              <div class="menu__item">
+                <div>
+                  <p class="menu__title">Amberjack Crudo</p>
+                  <p class="menu__desc">Yuzu kosho, pickled shallots, smoked olive oil</p>
+                </div>
+                <span class="menu__price">€18</span>
+              </div>
+              <div class="menu__item">
+                <div>
+                  <p class="menu__title">Charred Octopus</p>
+                  <p class="menu__desc">Chorizo emulsion, confit potatoes, fennel pollen</p>
+                </div>
+                <span class="menu__price">€21</span>
+              </div>
+              <div class="menu__item">
+                <div>
+                  <p class="menu__title">Porcini Arancini</p>
+                  <p class="menu__desc">Aged parmesan, truffle aioli, lemon zest</p>
+                </div>
+                <span class="menu__price">€16</span>
+              </div>
+            </div>
+            <div class="menu__group">
+              <h3>Mains</h3>
+              <div class="menu__item">
+                <div>
+                  <p class="menu__title">Seared Sea Bass</p>
+                  <p class="menu__desc">Artichoke barigoule, saffron broth, basil oil</p>
+                </div>
+                <span class="menu__price">€32</span>
+              </div>
+              <div class="menu__item">
+                <div>
+                  <p class="menu__title">Braised Short Rib</p>
+                  <p class="menu__desc">Smoked mash, glazed baby carrots, cacao jus</p>
+                </div>
+                <span class="menu__price">€36</span>
+              </div>
+              <div class="menu__item">
+                <div>
+                  <p class="menu__title">Wild Mushroom Risotto</p>
+                  <p class="menu__desc">Porcini broth, pecorino, roasted hazelnuts</p>
+                </div>
+                <span class="menu__price">€28</span>
+              </div>
+            </div>
+            <div class="menu__group">
+              <h3>Experience</h3>
+              <div class="menu__item">
+                <div>
+                  <p class="menu__title">Tasting Journey</p>
+                  <p class="menu__desc">Seven courses inspired by the season with wine pairing</p>
+                </div>
+                <span class="menu__price">€120</span>
+              </div>
+              <div class="menu__item">
+                <div>
+                  <p class="menu__title">Chef's Counter</p>
+                  <p class="menu__desc">Interactive degustation at the kitchen counter (8 seats)</p>
+                </div>
+                <span class="menu__price">€145</span>
+              </div>
+              <div class="menu__item">
+                <div>
+                  <p class="menu__title">Sommelier Flight</p>
+                  <p class="menu__desc">Curated cellar highlights, five pours</p>
+                </div>
+                <span class="menu__price">€58</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="specials section" id="beverage">
+        <div class="container grid grid-2">
+          <div class="media-frame vertical">
+            <img src="assets/img/wine_cellar.avif" alt="Wine cellar">
+            <div class="media-tag">Curated cellar</div>
+          </div>
+          <div class="section__content">
+            <p class="eyebrow">Beverage</p>
+            <h2>Cellar stories and crafted cocktails.</h2>
+            <p>Our sommeliers pair each course with pours from Piedmont, Burgundy, and boutique biodynamic vineyards. The cocktail program celebrates Italian classics with seasonal twists.</p>
+            <div class="paired">
+              <div>
+                <p class="paired__title">Signature cocktails</p>
+                <p class="paired__desc">Smoked Negroni · Bergamot Spritz · Barolo Manhattan</p>
+              </div>
+              <div>
+                <p class="paired__title">Wine flights</p>
+                <p class="paired__desc">Verticals of Barbaresco · Grower Champagne discoveries · Tuscan Super Tuscan set</p>
+              </div>
+            </div>
+            <div class="cta-inline">
+              <a class="btn btn-outline" href="chef.html">Meet the chef</a>
+              <a class="btn btn-primary" href="reservation.html">Book pairing</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer section" id="contact">
+      <div class="container grid grid-3">
+        <div>
+          <a class="logo" href="index.html">Crafto<span>Restaurant</span></a>
+          <p class="footer__text">Fine dining destination blending seasonal Italian cuisine with contemporary flair.</p>
+        </div>
+        <div>
+          <p class="footer__label">Visit us</p>
+          <p class="footer__text">Via Brera 14, Milano<br>Open daily 11:00 - 23:30</p>
+          <p class="footer__text">Tel: +39 02 3456 7890</p>
+        </div>
+        <div>
+          <p class="footer__label">Stay updated</p>
+          <form class="footer__form">
+            <input type="email" placeholder="Your email">
+            <button type="submit">Subscribe</button>
+          </form>
+          <div class="social">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Tripadvisor</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__base">
+        <div class="container footer__base-inner">
+          <span>© 2024 Crafto Restaurant. All rights reserved.</span>
+          <span>Designed for your bespoke dining experience.</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
